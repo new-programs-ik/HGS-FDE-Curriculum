@@ -1,0 +1,12 @@
+# Everything the class demos need, sections 01–05 plus the notebooks.
+#   pip install -r requirements.txt
+# Or install one section only:
+#   pip install -r requirements/03-building-production-agents.txt
+# The one-command install (venv + agent + Node deps) is ./install.sh. See setup.md.
+
+-r requirements/01-customer-discovery.txt
+-r requirements/02-sow-pricing-architecture.txt
+-r requirements/03-building-production-agents.txt
+-r requirements/04-integration-mcp-rbac.txt
+-r requirements/05-evals-observability-handover.txt
+-r requirements/notebooks.txt

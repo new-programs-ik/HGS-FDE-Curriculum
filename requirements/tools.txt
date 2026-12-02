@@ -1,0 +1,5 @@
+# Optional maintainer tooling, not needed for any class demo.
+# labs/build/demo/shots_build.py — evidence screenshots.
+# After installing, also run: python -m playwright install chromium
+
+playwright>=1.45

@@ -1,0 +1,12 @@
+# Section 05 · Evals & Observability + Platform Reliability & Handover
+# Demos: golden gate, adversarial-only run, Promptfoo rubric grader, trace spans,
+# incident drill.
+#   make golden, labs/prove/*.py
+#   notebooks/evals_notebook.ipynb
+#
+# Promptfoo runs through `npx` (Node), and the rubric model through Ollama. Neither is
+# a pip package; see setup.md.
+
+pytest>=8.0                   # golden/unit test runs
+boto3>=1.35                   # check_spans.py reads CloudWatch ☁️
+pyyaml>=6.0                   # evals notebook reads promptfoo YAML

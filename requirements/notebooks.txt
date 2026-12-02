@@ -1,0 +1,5 @@
+# The companion notebooks in codebase/notebooks/ (one per section).
+# Their per-section imports are covered by 01–05; this adds the Jupyter runtime.
+
+jupyterlab>=4.0
+ipykernel>=6.29

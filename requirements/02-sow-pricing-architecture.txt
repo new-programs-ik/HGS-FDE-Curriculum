@@ -1,0 +1,7 @@
+# Section 02 · Solution Architecture
+# Demos: stack-choice matrix, integration-topology selector, API health + RBAC (curl).
+#   labs/design/demo/stack_matrix.py, labs/design/demo/topology.py
+#   notebooks/sow_notebook.ipynb
+#
+# Every section-02 demo runs on the Python standard library alone. Nothing to install.
+# This file exists so the section-by-section layout stays complete.

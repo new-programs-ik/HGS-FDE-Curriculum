@@ -1,0 +1,10 @@
+# Section 04 · Enterprise Integration + MCP Servers & RBAC
+# Demos: governed MCP door + two-analyst test, AgentCore Gateway, Slack escalation/bot.
+#   labs/integrate/*.py, labs/integrate/agentcore_gateway/gateway_setup.py
+#   notebooks/integration_notebook.ipynb
+#
+# mcp_demo.py and meridian_slack_mcp.py are stdlib-only (JSON-RPC by hand).
+
+requests>=2.31                # notebook + live portal calls
+boto3>=1.35                   # gateway_setup.py apply/invoke/destroy ☁️ (SigV4 via botocore)
+slack_sdk>=3.27               # meridian_slack_bot.py Socket Mode 💬

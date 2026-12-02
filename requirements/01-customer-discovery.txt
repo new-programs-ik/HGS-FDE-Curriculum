@@ -1,0 +1,12 @@
+# Section 01 · Customer Discovery
+# Demos: live triage agent on the Postgres bank, smoke eval gate, unit tests, seed.
+#   make agent / make eval / make test / make up
+#   notebooks/customer_discovery_notebook.ipynb  (stdlib only)
+#
+# The agent itself (codebase/agent, `meridian-agent`) is installed by install.sh as an
+# editable package. It is not listed here because pip resolves local paths in
+# requirements files against the current directory, not this file.
+
+psycopg[binary]>=3.1      # agent reads the live Meridian Postgres (`--extra db`)
+faker>=25.0               # seed generator (platform/db/seed/generate.py)
+pytest>=8.0               # make test / make verify
